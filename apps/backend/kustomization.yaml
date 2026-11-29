@@ -1,0 +1,11 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+namespace: itkhrportal
+resources:
+- deployment.yaml
+- service.yaml
+- configmap.yaml
+images:
+- name: itkhrportal-backend
+  newName: docker.io/manojkrishnappa/itkhrportal-backend
+  newTag: 31e86ee96213be99e6e9e500e70f706162b39674
